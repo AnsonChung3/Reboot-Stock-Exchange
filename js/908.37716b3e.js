@@ -1,0 +1,1 @@
+"use strict";(globalThis["webpackChunkrebootstockexchange"]=globalThis["webpackChunkrebootstockexchange"]||[]).push([[908],{2908:(e,o,t)=>{t.r(o),t.d(o,{default:()=>h});var s=t(9835);const c={class:"CustomeLayout"};function r(e,o){const t=(0,s.up)("router-view");return(0,s.wg)(),(0,s.iD)("div",c,[(0,s.Wm)(t)])}var a=t(1639);const n={},u=(0,a.Z)(n,[["render",r]]),h=u}}]);
