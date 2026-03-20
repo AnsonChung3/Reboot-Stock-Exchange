@@ -1,1 +1,17 @@
 // app global css in SCSS form
+// (1) Market / Portfolio tabs
+//   .q-tab {
+//     border: 5px solid #9ED9CB;
+//   }
+
+// (2) Individual stock cards in market and portfolio panels
+.display-buy,
+.display-sell {
+    border: 5px solid #D99ED0;
+    margin: 0 1rem 1rem 0;
+    padding: 1rem
+}
+
+.confirm-dialogue {
+    border: 5px solid #D9BC9E;
+}

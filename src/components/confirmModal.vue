@@ -1,6 +1,6 @@
 <template>
     <q-dialog>
-        <q-card dark>
+        <q-card dark class="confirm-dialogue">
             <q-card-section class="text-center">Are you sure you want to proceed?</q-card-section>
             <q-card-actions align="center">
                 <q-btn label="Cancel" v-close-popup />
